@@ -1,15 +1,16 @@
 # Simple-Calculator
 
 ## Description
-A simple Python calculator project.
+A simple Java calculator project.
 
 ## Features
 - Addition
 - Subtraction
 - Multiplication
+- Division
 
 ## Technologies
-- Python
+- Java
 - Git
 - GitHub
 
